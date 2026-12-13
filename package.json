@@ -1,0 +1,1 @@
+{"description":"One line from the fridge light at 3 a.m.: cold rendang, one whispered excuse, Dad blamed.","license":"MIT","name":"fridge-light-3am-one-liner","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
